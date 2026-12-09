@@ -12,7 +12,7 @@
 ## ■ アプリのイメージ
 | |
 |-|
-| <img src="https://github.com/user-attachments/assets/cd748ecf-976b-44e8-ba76-dae14d5986da" width="300px"> |
+| <img src="https://github.com/user-attachments/assets/4870f759-bb29-4b5f-bbd2-0640d7659020" width="300px"> |
 
 ## ■ アプリを作ったきっかけ
 
@@ -81,6 +81,18 @@
 | サイドメニューから閲覧                                                                                               | メモ一覧から閲覧                                                                                    |
 | ------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------- | 
 |<img src="https://github.com/user-attachments/assets/b437ea11-e4d4-4d59-b603-3fc56b27c4cb" width="300px">| <img src="https://github.com/user-attachments/assets/cbb92a3b-5544-487a-9a2a-3b59c52b2edc" width="300px">|
+
+
+### ウィジェットの使い方
+
+- ホーム画面にウィジェットが配置できます。
+- ウィジェットには最後に編集したメモの内容が表示されます。
+- メモが表示されているウィジェットをタップすると、アプリが開いてそのメモの編集ができます。
+
+|ウィジェットの配置|編集画面の表示　　　　　|
+|---------------|--------------------|
+|<img src="https://github.com/user-attachments/assets/504c208d-5161-491a-858d-7ffa662f0f7f" width="300px">|<img src="https://github.com/user-attachments/assets/593200c8-0cf6-461d-9aac-797ccdac36d9" width="300px">|
+
 ## ■ 最後に
 ここまでご覧いただき誠にありがとうございました。
 <br>
